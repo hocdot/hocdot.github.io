@@ -14,7 +14,7 @@
         <div class="col-sm-9" style="position: relative;padding-right: 0px;padding-left: 20px;">
           <div class="title">
             <span class="pub-counter">{{ counter }}.</span>
-            <a href="{{ link.pdf }}">{{ link.title }}</a>
+            {% if link.pdf %}<a href="{{ link.pdf }}">{{ link.title }}</a>{% else %}{{ link.title }}{% endif %}
           </div>
           <div class="author">{{ link.authors }}</div>
           <div class="periodical">
@@ -45,7 +45,7 @@
       <div class="col-sm-9" style="position: relative;padding-right: 0px;padding-left: 20px;">
         <div class="title">
           <span class="pub-counter">{{ counter }}.</span>
-          <a href="{{ link.pdf }}">{{ link.title }}</a>
+          {% if link.pdf %}<a href="{{ link.pdf }}">{{ link.title }}</a>{% else %}{{ link.title }}{% endif %}
         </div>
         <div class="author">{{ link.authors }}</div>
         <div class="periodical">

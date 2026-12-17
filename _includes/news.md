@@ -1,4 +1,6 @@
 ## News
+- 12/2026: **ICLR'27** paper on structured zonotopes for verifying GPT-2 classifiers.
+- 12/2026: **ICLR'27** paper on relaxation for verifying multi-parameter bit flips.
 - 10/2026: Received full-time offer for **Applied Scientist** from **Amazon** (*Prime Air*).
 - 10/2026: Received **Spring/Summer 2027 High Impact Grant** from **GMU**.
 - 09/2026: **NeurIPS'26** workshop paper on certifying MILP results with Lean.

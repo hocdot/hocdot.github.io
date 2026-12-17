@@ -1,12 +1,30 @@
 main:
 
+  - title: "ZonoGPT: Towards An Abstract Domain for Verifying Large GPT Models"
+    pages: 
+    authors: Hai Duong; Thanh Le; ThanhVu Nguyen
+    conference_short: ICLR'27
+    conference: International Conference on Learning Representations
+    year: 2027
+    code: https://anonymous.4open.science/r/zonogpt/
+    pdf: https://arxiv.org/pdf/2609.34457
+
+  - title: "Towards Verifying Neural Networks Against Multi-Parameter Bit-Flip Perturbations"
+    pages: 
+    authors: Hai Duong; Thanh Le; Nguyen Ho; ThanhVu Nguyen
+    conference_short: ICLR'27
+    conference: International Conference on Learning Representations
+    year: 2027
+    code: https://anonymous.4open.science/r/m-BFV/
+    pdf: https://arxiv.org/pdf/2610.08876
+
   - title: "Verifying Neural Networks with Reinforcement Learning"
     pages: 
     authors: Hai Duong; Thanh Le; ThanhVu Nguyen
     conference_short: NeurIPS'26
     conference: Neural Information Processing Systems
     year: 2026
-    code: 
+    code: https://github.com/dynaroars/rl-smart-branching
     pdf: ./assets/papers/duong2026verifying3.pdf
   
   - title: "LeanVIPR: A Formally Verified Certificate Checker for Exact Mixed-Integer Programming"
@@ -16,7 +34,7 @@ main:
     conference: Neural Information Processing Systems
     track: VERICODEGEN Workshop
     year: 2026
-    code: 
+    code: https://github.com/cruisesong7/LeanVIPR
     pdf: ./assets/papers/song2026leanvipr.pdf
 
 
